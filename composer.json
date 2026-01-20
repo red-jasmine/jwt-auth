@@ -17,7 +17,7 @@
         }
     ],
     "require": {
-        "red-jasmine/support": "1.0.x-dev",
+        "red-jasmine/support": "^1.0",
         "tymon/jwt-auth": "^2.2"
     },
     "autoload": {
@@ -60,6 +60,5 @@
             "dev-develop": "1.0.x-dev"
         }
     },
-    "minimum-stability": "dev",
     "prefer-stable": true
 }
